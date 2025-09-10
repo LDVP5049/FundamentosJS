@@ -34,5 +34,7 @@ function calcular() {
         <p>Módulo: ${num1 % num2}</p>
         <p>Exponenciación: ${num1 ** num2}</p>
     `;
-    document.getElementById('resultados').innerHTML = resultados;   
+    document.getElementById('resultados').innerHTML = resultados;  
+    
+console.log(resultados) 
 }
